@@ -4,62 +4,200 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Free open-source tools for ecommerce and dropshipping entrepreneurs.">
-  <title>OpenDropship Lab — Free Ecommerce Tools</title>
+  <title>OpenDropship Lab — Build Smarter</title>
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
-  <header>
-    <h1>OpenDropship Lab</h1>
-    <p>Free tools. Open knowledge. Smarter commerce.</p>
+  <header class="navbar">
+    <a href="#home" class="brand">
+      <span class="brand-logo">O</span>
+      OpenDropship Lab
+    </a>
+
+    <nav>
+      <a href="#tools">Products</a>
+      <a href="#tools">Tools</a>
+      <a href="#resources">Resources</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <a class="github-link"
+       href="https://github.com/leirad20012001-pixel/OpenDropship-Lab"
+       target="_blank" rel="noopener noreferrer">
+      GitHub ↗
+    </a>
   </header>
 
   <main>
-    <section id="welcome">
-      <h2>Build smarter. Grow better.</h2>
+
+    <section id="home" class="hero">
+
+      <span class="hero-label">
+        ✦ FREE OPEN-SOURCE ECOSYSTEM
+      </span>
+
+      <h1>
+        Build smarter.<br>
+        Grow <span>faster.</span>
+      </h1>
+
       <p>
-        Free and open-source tools to help ecommerce
-        entrepreneurs make better decisions.
+        Everything you need to research products,
+        understand your numbers and grow your
+        ecommerce business — all in one place.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#tools" class="primary-button">
+          Explore Free Tools →
+        </a>
+        <a href="https://github.com/leirad20012001-pixel/OpenDropship-Lab"
+           class="secondary-button"
+           target="_blank" rel="noopener noreferrer">
+          Explore GitHub
+        </a>
+      </div>
+
+      <div class="dashboard">
+
+        <div class="dashboard-sidebar">
+          <div class="mini-brand">✦ ODL</div>
+          <div class="side-item active">◈ Overview</div>
+          <div class="side-item">▤ Product Research</div>
+          <div class="side-item">◉ Calculators</div>
+          <div class="side-item">▧ Resources</div>
+          <div class="side-item">⚙ Settings</div>
+        </div>
+
+        <div class="dashboard-content">
+          <div class="dashboard-heading">
+            <div>
+              <span class="dashboard-label">OPEN DROPSHIP LAB</span>
+              <h2>Your ecommerce workspace</h2>
+              <p>Free tools for smarter decisions.</p>
+            </div>
+            <span class="live-status">● Project preview</span>
+          </div>
+
+          <div class="metric-grid">
+            <div class="metric-card">
+              <span>Available tools</span>
+              <strong>01</strong>
+              <small>Initial release</small>
+            </div>
+            <div class="metric-card">
+              <span>Project status</span>
+              <strong>Early</strong>
+              <small>Under development</small>
+            </div>
+            <div class="metric-card">
+              <span>Access</span>
+              <strong>Free</strong>
+              <small>Open source</small>
+            </div>
+          </div>
+
+          <div class="chart-card">
+            <div class="chart-heading">
+              <div>
+                <strong>Our vision</strong>
+                <p>Building useful ecommerce tools</p>
+              </div>
+              <span>OPEN SOURCE</span>
+            </div>
+
+            <div class="chart-visual">
+              <div class="chart-bar bar-one"></div>
+              <div class="chart-bar bar-two"></div>
+              <div class="chart-bar bar-three"></div>
+              <div class="chart-bar bar-four"></div>
+              <div class="chart-bar bar-five"></div>
+              <div class="chart-bar bar-six"></div>
+              <div class="chart-bar bar-seven"></div>
+            </div>
+            <p class="chart-note">
+              Illustrative visual — not real business metrics.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="tools" class="tools-section">
+      <span class="section-label">THE TOOLKIT</span>
+      <h2>Everything starts with a smarter decision.</h2>
+      <p>Explore our free ecommerce tools.</p>
+
+      <article class="tool-card">
+        <span class="tool-category">FINANCE & ANALYSIS</span>
+        <h3>Profit Calculator</h3>
+        <p>
+          Calculate your estimated costs, net profit
+          and profit margin.
+        </p>
+
+        <form id="profit-form">
+          <label for="selling-price">Selling Price ($)</label>
+          <input type="number" id="selling-price"
+            min="0.01" step="0.01" placeholder="49.99" required>
+
+          <label for="product-cost">Product Cost ($)</label>
+          <input type="number" id="product-cost"
+            min="0" step="0.01" placeholder="12.00" required>
+
+          <label for="shipping-cost">Shipping Cost ($)</label>
+          <input type="number" id="shipping-cost"
+            min="0" step="0.01" placeholder="5.00" required>
+
+          <label for="fees">Other Fees ($)</label>
+          <input type="number" id="fees"
+            min="0" step="0.01" placeholder="3.00" required>
+
+          <button type="submit">Calculate Profit →</button>
+        </form>
+
+        <div id="results" aria-live="polite">
+          <h4>Your Results</h4>
+          <p>Total Costs: <span id="total-costs">$0.00</span></p>
+          <p>Net Profit: <span id="net-profit">$0.00</span></p>
+          <p>Profit Margin: <span id="profit-margin">0.00%</span></p>
+        </div>
+      </article>
+    </section>
+
+    <section id="resources" class="info-section">
+      <span class="section-label">LEARN & GROW</span>
+      <h2>Knowledge should be accessible.</h2>
+      <p>
+        We plan to create practical guides and resources
+        to help entrepreneurs understand ecommerce,
+        marketing and business fundamentals.
+      </p>
+      <span class="coming-soon">More resources coming soon.</span>
+    </section>
+
+    <section id="about" class="info-section">
+      <span class="section-label">OUR MISSION</span>
+      <h2>Built for everyone.</h2>
+      <p>
+        OpenDropship Lab is an independent open-source
+        project making useful ecommerce tools and
+        knowledge accessible without expensive subscriptions.
       </p>
     </section>
 
-    <section id="tools">
-      <h2>Our Tools</h2>
-      <p>Useful tools for your ecommerce journey.</p>
-
-     <article>
-  <h3>Profit Calculator</h3>
-  <p>Calculate your estimated profit and profit margin.</p>
-
-  <form id="profit-form">
-
-    <label for="selling-price">Selling Price ($)</label>
-    <input type="number" id="selling-price" min="0" step="0.01" placeholder="49.99" required>
-
-    <label for="product-cost">Product Cost ($)</label>
-    <input type="number" id="product-cost" min="0" step="0.01" placeholder="12.00" required>
-
-    <label for="shipping-cost">Shipping Cost ($)</label>
-    <input type="number" id="shipping-cost" min="0" step="0.01" placeholder="5.00" required>
-
-    <label for="fees">Other Fees ($)</label>
-    <input type="number" id="fees" min="0" step="0.01" placeholder="3.00" required>
-
-    <button type="submit">Calculate Profit</button>
-  </form>
-
-  <div id="results" aria-live="polite">
-    <h4>Your Results</h4>
-    <p>Total Costs: <span id="total-costs">$0.00</span></p>
-    <p>Net Profit: <span id="net-profit">$0.00</span></p>
-    <p>Profit Margin: <span id="profit-margin">0.00%</span></p>
-  </div>
-</article>
-    </section>
   </main>
 
   <footer>
-    <p>OpenDropship Lab — Open Source Project</p>
+    <strong>OpenDropship Lab</strong>
+    <p>Free tools. Open knowledge. Smarter commerce.</p>
+    <a href="https://github.com/leirad20012001-pixel/OpenDropship-Lab">
+      Open-source project ↗
+    </a>
+    <p class="copyright">© 2026 OpenDropship Lab</p>
   </footer>
 
   <script src="script.js"></script>
