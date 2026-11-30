@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your free ecommerce workspace by OpenDropship Lab.">
+  <title>Workspace | OpenDropship Lab</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <div class="app-layout">
+
+    <aside class="sidebar" id="sidebar">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">O</span>
+        <span>OpenDropship <small>LAB</small></span>
+      </a>
+
+      <p class="menu-label">WORKSPACE</p>
+
+      <button class="nav-item active" data-page="overview">
+        <span>◈</span> Overview
+      </button>
+
+      <button class="nav-item" data-page="research">
+        <span>⌕</span> Product Research
+        <small>SOON</small>
+      </button>
+
+      <button class="nav-item" data-page="calculators">
+        <span>▦</span> Calculators
+      </button>
+
+      <button class="nav-item" data-page="resources">
+        <span>▤</span> Resources
+        <small>SOON</small>
+      </button>
+
+      <div class="sidebar-bottom">
+        <a href="index.html">← Back to website</a>
+        <span>FREE & OPEN SOURCE</span>
+      </div>
+    </aside>
+
+    <div class="main-area">
+
+      <header class="topbar">
+        <button id="menu-toggle" aria-label="Toggle menu">☰</button>
+        <div>
+          <span class="top-label">OPEN DROPSHIP LAB</span>
+          <h1 id="page-title">Overview</h1>
+        </div>
+        <span class="workspace-status">● Free workspace</span>
+      </header>
+
+      <main class="workspace-content">
+
+        <section class="page active" id="overview">
+          <div class="welcome">
+            <span class="eyebrow">YOUR WORKSPACE</span>
+            <h2>Welcome to your <span>workspace.</span></h2>
+            <p>Your tools for making smarter ecommerce decisions.</p>
+          </div>
+
+          <div class="overview-grid">
+            <article class="overview-card">
+              <span>AVAILABLE TOOL</span>
+              <strong>01</strong>
+              <p>Profit calculator</p>
+            </article>
+
+            <article class="overview-card">
+              <span>ACCESS</span>
+              <strong>Free</strong>
+              <p>Open-source project</p>
+            </article>
+
+            <article class="overview-card">
+              <span>PROJECT STATUS</span>
+              <strong>Early</strong>
+              <p>Under development</p>
+            </article>
+          </div>
+
+          <div class="content-card">
+            <span class="eyebrow">GET STARTED</span>
+            <h3>Your ecommerce toolkit</h3>
+            <p>Start by calculating the profitability of your products.</p>
+            <button class="action-button" data-open="calculators">
+              Open calculators →
+            </button>
+          </div>
+        </section>
+
+        <section class="page" id="research">
+          <div class="welcome">
+            <span class="eyebrow">PRODUCT RESEARCH</span>
+            <h2>Find your next <span>opportunity.</span></h2>
+            <p>Tools for evaluating ecommerce product opportunities.</p>
+          </div>
+          <div class="content-card">
+            <h3>Product Research</h3>
+            <p>This section is planned and is not available yet.</p>
+            <span class="coming-soon">Coming soon</span>
+          </div>
+        </section>
+
+        <section class="page" id="calculators">
+          <div class="welcome">
+            <span class="eyebrow">FINANCE TOOLS</span>
+            <h2>Know your <span>numbers.</span></h2>
+            <p>Understand your costs, profit and margins.</p>
+          </div>
+
+          <div class="content-card calculator-card">
+            <h3>Profit Calculator</h3>
+            <p>Calculate your estimated profit per sale.</p>
+
+            <form id="profit-form">
+              <label for="selling-price">Selling Price ($)</label>
+              <input type="number" id="selling-price"
+                min="0.01" step="0.01" placeholder="49.99" required>
+
+              <label for="product-cost">Product Cost ($)</label>
+              <input type="number" id="product-cost"
+                min="0" step="0.01" placeholder="12.00" required>
+
+              <label for="shipping-cost">Shipping Cost ($)</label>
+              <input type="number" id="shipping-cost"
+                min="0" step="0.01" placeholder="5.00" required>
+
+              <label for="fees">Other Fees ($)</label>
+              <input type="number" id="fees"
+                min="0" step="0.01" placeholder="3.00" required>
+
+              <button type="submit" class="action-button">
+                Calculate Profit →
+              </button>
+            </form>
+
+            <div id="results" aria-live="polite">
+              <h4>Your Results</h4>
+              <p>Total Costs: <span id="total-costs">$0.00</span></p>
+              <p>Net Profit: <span id="net-profit">$0.00</span></p>
+              <p>Profit Margin: <span id="profit-margin">0.00%</span></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" id="resources">
+          <div class="welcome">
+            <span class="eyebrow">LEARN & GROW</span>
+            <h2>Knowledge is <span>power.</span></h2>
+            <p>Learn the fundamentals of ecommerce and online business.</p>
+          </div>
+          <div class="content-card">
+            <h3>Learning resources</h3>
+            <p>Educational guides and resources are planned for a future release.</p>
+            <span class="coming-soon">Coming soon</span>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
