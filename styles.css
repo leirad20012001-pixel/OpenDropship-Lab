@@ -1,0 +1,91 @@
+/* OpenDropship Lab — Main Styles */
+
+:root {
+  --background: #0b1020;
+  --surface: #151d30;
+  --primary: #7c8cff;
+  --text: #f4f6ff;
+  --muted: #a6aec4;
+  --border: #27324a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  padding: 28px 8%;
+  border-bottom: 1px solid var(--border);
+}
+
+header h1 {
+  font-size: 25px;
+  letter-spacing: -0.5px;
+}
+
+header p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+main {
+  width: min(100% - 40px, 1000px);
+  margin: 70px auto;
+}
+
+section {
+  margin-bottom: 55px;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+section p {
+  color: var(--muted);
+}
+
+article {
+  margin-top: 25px;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+article h3 {
+  margin-bottom: 10px;
+  color: var(--primary);
+}
+
+article p {
+  margin-bottom: 8px;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  main {
+    margin-top: 45px;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+}
